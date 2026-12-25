@@ -1,0 +1,40 @@
+name: Report a Sandy bug
+description: Share a reproducible example with synthetic data.
+body:
+  - type: markdown
+    attributes:
+      value: "This report is public. Remove prompts, clipboard contents, tokens, account names and file paths. Do not post security vulnerabilities here."
+  - type: input
+    id: environment
+    attributes:
+      label: Sandy version or commit, macOS version and chip
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which feature is affected?
+      options:
+        - Agent monitoring
+        - Clipboard history
+        - Notes
+        - Timers
+        - Notch layout
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the starting state and the smallest sequence that triggers the problem.
+      placeholder: "Example for timers — start a one-minute timer, collapse Sandy, wait for the minute to pass, then reopen Sandy."
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you expect and what happened instead?
+      description: Include how often it happens and whether reopening Sandy changes the result.
+    validations:
+      required: true

@@ -18,6 +18,8 @@ localizations and agent integration live in this repository.
 **Status:** version **0.2.0**, built from source. Phone access is planned; the
 current app sends agent notifications on the Mac only.
 
+[Install](#install-on-a-mac) · [Connect local agents](#connect-claude-code-and-codex) · [Troubleshoot](#troubleshooting) · [Report a bug](https://github.com/abdrsan/sandy-notch/issues/new?template=reproduction.yml)
+
 ## Features
 
 | Feature | What you can do |
@@ -214,6 +216,15 @@ To update a local installation, quit Sandy, rebuild, replace the app in the same
 Applications location and reopen it. To uninstall, first **Remove Claude Hooks**,
 disable login launch, quit Sandy and remove the app. Delete its support folder
 and `~/Pictures/Sandy` separately only if you want to erase saved data and images.
+
+### Check local Codex monitoring
+
+1. Enable **Monitoring** and the Codex source in **Settings → Agent Monitoring**.
+2. Start a fresh local Codex session in an empty folder. Ask it to list the files without changing them.
+3. Open Sandy with **⌃⌥Space** and check the agent list. A local session should appear even if macOS notifications are off. A cloud-only task will not appear here.
+4. If the list stays empty, check helper status. If the session appears but no alert arrives, check Agent Notifications, macOS notification permissions and Focus.
+
+[File a reproducible report](https://github.com/abdrsan/sandy-notch/issues/new?template=reproduction.yml) with your Sandy and macOS versions and the first step that failed. Use a disposable example. Keep session logs, prompts, clipboard contents and personal paths out of public issues.
 
 ## Development and checks
 
