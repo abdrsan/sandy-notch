@@ -70,7 +70,12 @@ installed Xcode toolchain if an older compiler is selected.
 ### 2. Get the source
 
 On this repository's GitHub page, choose **Code → Download ZIP**, unzip it and open
-the resulting folder in Finder. A Git clone works too if you already use Git.
+the resulting folder in Finder. If you use Git, run these commands instead and skip the Finder step below.
+
+```sh
+git clone https://github.com/abdrsan/sandy-notch.git
+cd sandy-notch
+```
 
 In Terminal, type `cd ` with a trailing space, drag the project folder from Finder
 into Terminal and press Return. It must contain `Package.swift`, `Sources` and
@@ -227,6 +232,8 @@ and `~/Pictures/Sandy` separately only if you want to erase saved data and image
 [File a reproducible report](https://github.com/abdrsan/sandy-notch/issues/new?template=reproduction.yml) with your Sandy and macOS versions and the first step that failed. Use a disposable example. Keep session logs, prompts, clipboard contents and personal paths out of public issues.
 
 ## Development and checks
+
+[Contribute to Sandy](CONTRIBUTING.md) · [Architecture](docs/architecture.md) · [Release checklist](docs/release-checklist.md)
 
 ```sh
 python3 Scripts/check-localizations.py  # Check UI and permission strings
